@@ -1,0 +1,6 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="VTV1" tvg-logo="https://example.com" group-title="Truyen Hinh Viet Nam",VTV1 HD
+http://link-truyen-hinh-cua-ban.com
+
+#EXTINF:-1 tvg-name="VTV3" tvg-logo="https://example.com" group-title="Truyen Hinh Viet Nam",VTV3 HD
+http://link-truyen-hinh-cua-ban.com
